@@ -1,4 +1,13 @@
 Welcome to the Diru wiki!
 
+
+## Supported translators
+
+Translator | Prefix
+-----------|-------
+DeepL      | dpl
+Google     | gtr
+
 ## Commands:
-The commands are pretty simple. If you want to translate a message, reply to it with `deepl`, this will translate to British English. Want it translating to another language? Reply with `deepl [language code]`, you can see all the language codes in the [supported translators](https://github.com/Lucxjo/Diru/wiki/Supported-translators-languages) page.
+To translate a phrase, just mention the bot then type the translation service prefix as above, the language code that you want it to translate it into, and then your phrase.
+To translate a message, mention the bot in a reply to the message with the translation service prefix and then the language code that you want it to translate it into
