@@ -1,0 +1,5 @@
+## Overview
+One of the first things that you'll notice is that Diru.Go is centred around text commands whereas Diru.Node focuses on application commands. After a transition period, text commands will be removed from Diru.Node, as such some of the original text commands may not function the same.
+
+## Message Translations
+Diru.Node does have the feature to translate an existing message, however this does not work through through replies. Instead, open the context menu either by using a secondary click (Desktop/Laptop OS) or a long press (Mobile) on the message, and navigate to "Applications". A dialogue will open, you can edit the text you want to translate or enter a specific language. Press send and a message will be sent to the channel (visible to everyone if you can manage messages in the server, otherwise hidden).
